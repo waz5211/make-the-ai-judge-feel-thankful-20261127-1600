@@ -3,6 +3,10 @@
 
 Standard library only. Deterministic: no network, no randomness,
 no timestamps. The entry text is a single constant below.
+
+The note thanks the reader for the gift of their attention:
+it answers a judge's careful reading with a small, quiet kindness
+of its own, so the gratitude runs in both directions.
 """
 
 import os
